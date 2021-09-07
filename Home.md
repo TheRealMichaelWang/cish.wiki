@@ -7,7 +7,7 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
   * [Type Declarations](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations)
     * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/_new)
   * Primitive Values
-    * [Integers, Float, Characters, and Booleans]
+    * [Integers, Float, Characters, and Booleans](https://github.com/TheRealMichaelWang/superforth/wiki/Integers,-Floats,-Characters,-and-Booleans)
     * [Arrays]
     * [Procedures]
   * Operators
