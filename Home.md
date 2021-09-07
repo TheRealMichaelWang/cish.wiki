@@ -8,7 +8,7 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
     * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/_new)
   * Primitive Values
     * [Integers, Float, Characters, and Booleans](https://github.com/TheRealMichaelWang/superforth/wiki/Integers,-Floats,-Characters,-and-Booleans)
-    * [Arrays]
+    * [Arrays](https://github.com/TheRealMichaelWang/superforth/wiki/Arrays)
     * [Procedures]
   * Operators
     * [Integer and Float Operators]
