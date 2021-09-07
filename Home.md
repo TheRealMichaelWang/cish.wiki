@@ -5,11 +5,12 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
   * [CLI usage]
 * The Language and Syntax
   * [Type Declarations](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations)
-    * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/_new)
+    * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments)
   * Primitive Values
     * [Integers, Float, Characters, and Booleans](https://github.com/TheRealMichaelWang/superforth/wiki/Integers,-Floats,-Characters,-and-Booleans)
     * [Arrays](https://github.com/TheRealMichaelWang/superforth/wiki/Arrays)
-    * [Procedures]
+    * [Procedures](https://github.com/TheRealMichaelWang/superforth/wiki/Procedures)
+      * [Variable Scoping](https://github.com/TheRealMichaelWang/superforth/wiki/Variable-Scoping)
   * Operators
     * [Integer and Float Operators]
     * [Array Operators]
