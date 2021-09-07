@@ -14,5 +14,5 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
   * Operators
     * [Integer and Float Operators](https://github.com/TheRealMichaelWang/superforth/wiki/Integer-and-Float-Operators)
     * [Array Indexing](https://github.com/TheRealMichaelWang/superforth/wiki/Array-Operators)
-    * [Procedure Calls]
+    * [Procedure Calls](https://github.com/TheRealMichaelWang/superforth/wiki/Procedure-Calls)
 ***
