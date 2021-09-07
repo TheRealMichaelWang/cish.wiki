@@ -12,8 +12,7 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
     * [Procedures](https://github.com/TheRealMichaelWang/superforth/wiki/Procedures)
       * [Variable Scoping](https://github.com/TheRealMichaelWang/superforth/wiki/Variable-Scoping)
   * Operators
-    * [Integer and Float Operators]
-    * [Array Operators]
-      * [Array Indexing]
+    * [Integer and Float Operators](https://github.com/TheRealMichaelWang/superforth/wiki/Integer-and-Float-Operators)
+    * [Array Indexing](https://github.com/TheRealMichaelWang/superforth/wiki/Array-Operators)
     * [Procedure Calls]
 ***
