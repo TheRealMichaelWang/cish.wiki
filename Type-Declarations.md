@@ -65,4 +65,4 @@ global array<proc<nothing, int>> handlers = [
 ```
 In the example above, all the elements of ```handlers``` are procedures that return nothing. 
 ## Type Arguments
-SuperForth Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page]()
+SuperForth Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/_new).
