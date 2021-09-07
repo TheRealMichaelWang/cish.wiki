@@ -1,6 +1,6 @@
 Welcome to the SuperForth wiki, the only documentation repository you'll ever need for the SuperForth programming language. If you'd like to add a new page, please [create an issue](https://github.com/TheRealMichaelWang/superforth/issues).
 ***
-* Getting Started with SuperForth
+* Getting Started
   * [Installation]
   * [CLI usage]
 * The Language and Syntax
