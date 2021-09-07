@@ -4,8 +4,8 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
   * [Installation]
   * [CLI usage]
 * The Language and Syntax
-  * [Type Declarations]
-    * [Type Arguments]
+  * [Type Declarations](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations)
+    * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/_new)
   * Primitive Values
     * [Integers, Float, Characters, and Booleans]
     * [Arrays]
