@@ -3,3 +3,4 @@
 2. Unzip the zip file.
 3. Create a directory called ```bin``` in the same parent directory as ```src```.
 4. Run the makefile. If it doesn't work the first time, run it again.
+**Note:** There aren't any optimizations being applied in the makefile, so if you want more performance, use the ```-O3``` flag in the gcc commands.
