@@ -7,6 +7,8 @@ foreign 123 "michael" output_var
 ```
 would find function number 123, which may have a different functionality depending on how you modify SuperForth, send in the operand value ```"michael"```, and write the output into ```output_var```. Errors may occur because, as mentioned before foreign functions don't perform any meaningful type checking. The function will carry out its purpose regardless of whether the input values are correct.
 
+However, if an foreign call has no input, it must have no output. Foreign call may always have inputs regardless of whether it has an output. 
+
 # Standard Library Foreign OpCode Table
 This table details the opcodes on a *standard*, unmodified SuperForth implementation. If you're using a modified version of SuperForth, consult it's developers before directly accessing foreign functions. Otherwise, it's best to use the wrapper functions they provide. 
 | OpCode | Expected Operand Value | Expected Output Value | Functionality | Support/Suggested Support |
