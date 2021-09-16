@@ -2,7 +2,7 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
 ***
 * Getting Started
   * [Installation](https://github.com/TheRealMichaelWang/superforth/wiki/Installation)
-  * [CLI usage]
+  * [CLI usage](https://github.com/TheRealMichaelWang/superforth/wiki/Command-Line-Usage)
 * The Language and Syntax
   * [Type Declarations](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations)
     * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments)
