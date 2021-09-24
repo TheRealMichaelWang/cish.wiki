@@ -11,6 +11,7 @@ There are four principle functionality flags.
 |Compile and Run|```-cr```|Yes|No|
 |Inspect Dump|```-d```|Yes|No
 
-## Argument Flags
+## Argument/Specifier Flags
 To specify an source, use the ```-s``` flag followed by a source specifier(ie filepath).
 To specify an output, use the ```-o``` flag followed by an output specifier(ie filepath).
+**Note:** Usually the source specifier is required *before* the output specifier.
