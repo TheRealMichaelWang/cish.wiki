@@ -18,13 +18,19 @@ These types are allowed to have type arguments.
 
 **Note:** All supertypes have a type argument limit of 100 types. That means that procedures have can have a *maximum* of 99 arguments, and a *minimum* of 1 type argument to specify it's return type.
 
+# User-Defined/"Typedefed" types.
+These types fall under one of the following categories - some of which are super types that can handle type arguments. They can all be referenced by typing the user-defined type's relevant identifier in the place of an expected type. Note that superforth doesn't support a typedef the same way C does.
+| Type | Is Super Type |
+| --- | --- |
+| Structs/Records | Yes |
+| Generic Type Arguments | No |
+
 # Special Types
 These types have their special functionality, and don't *exactly* conform to the same patterns normal primitive/super types support. See the section below the table for more information regarding the specifics of each special type.
 | Usage | Type |
 | --- | --- |
 | ```auto``` | Automatic Type |
 | ```nothing``` | Equivalent of C void |
-| ```typearg yourTypeArgId``` | Type Argument |
 
 ## The Automatic Type
 The automatic type is only allowed in the type specification of a variable declaration or the type specification of a procedure literals return type. Any usage outside the specified use-cases should invoke a ```TYPE_NOT_ALLOWED``` error. Using the auto keyword will tell the SuperForth compiler to assume the type of the value at the *first* return statement, or the set value depending on the context of it's usage.
@@ -65,4 +71,4 @@ global array<proc<nothing, int>> handlers = [
 ```
 In the example above, all the elements of ```handlers``` are procedures that return nothing. 
 ## Type Arguments
-SuperForth Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/_new).
+SuperForth Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments).
