@@ -31,6 +31,7 @@ These types have their special functionality, and don't *exactly* conform to the
 | --- | --- |
 | ```auto``` | Automatic Type |
 | ```nothing``` | Equivalent of C void |
+See the bottom of this page for more information/links regarding Superforth generics and records/structs.
 
 ## The Automatic Type
 The automatic type is only allowed in the type specification of a variable declaration or the type specification of a procedure literals return type. Any usage outside the specified use-cases should invoke a ```TYPE_NOT_ALLOWED``` error. Using the auto keyword will tell the SuperForth compiler to assume the type of the value at the *first* return statement, or the set value depending on the context of it's usage.
