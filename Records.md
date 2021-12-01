@@ -28,3 +28,22 @@ student michael = new student;
 print_age(michael); //this is completley valid
 ```
 Also note that every instance of a derived record would also assume and initialize the same default values declared in any of it's base records.
+
+## Using Generic Type-Parameters
+Record-prototypes may also specify generic type parameters in the same way procedures do. However, do note that inherited records will also request generic type arguments if applicable. See more [here](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments) about type arguments/parameters.
+### With Inheritance
+```
+record list<elemType> {
+  //...stuff
+}
+
+record queue<queueElem> extends list<queueElem> {
+  //...more stuff
+}
+```
+**Note:** You can also pass generic type parameters as type arguments because after all they are types.
+
+# Linking
+Note that upon any declaration of a then-undeclared identifier will declare a record type. Note that the first declaration will also specify the amount of expected generic type arguments of a record. This may cause further ```ERROR_UNEXPECTED_ARGUMENT_SIZE``` down the line when another reference to the same struct, or a record declaration uses a different amount of generic type arguments.
+
+At the very end of parsing (when an EOF is reached on the first input file), SuperForth will invoke an ```ERROR_UNDECLARED``` upon any undefined structs. It doesn't accurately reflect the first-reference/definition, but it will fail compilation.
