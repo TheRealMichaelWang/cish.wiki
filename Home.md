@@ -8,9 +8,11 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
     * [Type Arguments](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments)
   * Primitive Values
     * [Integers, Float, Characters, and Booleans](https://github.com/TheRealMichaelWang/superforth/wiki/Integers,-Floats,-Characters,-and-Booleans)
-    * [Arrays](https://github.com/TheRealMichaelWang/superforth/wiki/Arrays)
     * [Procedures](https://github.com/TheRealMichaelWang/superforth/wiki/Procedures)
       * [Variable Scoping](https://github.com/TheRealMichaelWang/superforth/wiki/Variable-Scoping)
+  * Collection/Object Values
+    * [Arrays](https://github.com/TheRealMichaelWang/superforth/wiki/Arrays)
+    * [Records](https://github.com/TheRealMichaelWang/superforth/wiki/Records)
   * Operators
     * [Integer and Float Operators](https://github.com/TheRealMichaelWang/superforth/wiki/Integer-and-Float-Operators)
     * [Array Indexing](https://github.com/TheRealMichaelWang/superforth/wiki/Array-Operators)
