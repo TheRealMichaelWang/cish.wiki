@@ -6,7 +6,7 @@ These types form the foundation of SuperForth's type system.
 | --- | --- | --- | --- |
 | ```bool``` | Boolean | True/False | 4 |
 | ```char``` | Character | ASCII/UTF-8 | 1 |
-| ```int``` | Integer | -2^7 to 2^7 | 8 |
+| ```int``` | Integer | -2^63 to 2^63 | 8 |
 | ```float``` | Float | Any IEEE Double | 8 |
 
 # Super Types
