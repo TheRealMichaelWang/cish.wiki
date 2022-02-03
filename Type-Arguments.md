@@ -31,4 +31,7 @@ procwithgenerics<int, char>(myIntArray, myStupidChar);
 ```
 Also, if generics are applicable in the current scope **generics can also be passed as type arguments**. Keep in mind that SuperForth type arguments are actually non-deterministic.
 
+# In Records
+Please refer to [this](https://github.com/TheRealMichaelWang/superforth/wiki/Records#using-generic-type-parameters) wiki article that details how type arguments work with records. Keep in mind, that the rules stated here all apply in the same manner.
+
 
