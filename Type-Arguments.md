@@ -29,6 +29,6 @@ To pass type arguments into type parameters, you'd have to pass it in using `<` 
 ```
 procwithgenerics<int, char>(myIntArray, myStupidChar);
 ```
-Also, if generics are applicable in the current scope *generics can also be passed as type arguments*.
+Also, if generics are applicable in the current scope **generics can also be passed as type arguments**. Keep in mind that SuperForth type arguments are actually non-deterministic.
 
 
