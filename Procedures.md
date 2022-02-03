@@ -5,3 +5,4 @@ proc (int a, int b) return int {
 }
 ```
 Read more about variable scoping, and how it applies to procedures [here](https://github.com/TheRealMichaelWang/superforth/wiki/Variable-Scoping).
+Read more about type arguments, and how they apply to procedures[here](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments#in-procedures).
