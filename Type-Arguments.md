@@ -25,4 +25,10 @@ global readonly auto procwithgenerics = proc<typearg1, typearg2>(array<typearg1>
 Note that if ```procwithgenerics``` were to typecheck against another procedure, not only would it need to have the same amount of value parameters, but it **has to have the same number parameters**. 
 Also note that ```typearg1``` will not be type compatible(it will fail in a typecheck) with any ```typearg2```. Generics are automatically assumed to have no predefined characteristics or traits whatsoever, and can only be type-compatible amongst other generics of the same type.
 
+To pass type arguments into type parameters, you'd have to pass it in using `<` and `>` to to encapsulate a few type's as arguments before declaring value arguments. Take this for example:
+```
+procwithgenerics<int, char>(myIntArray, myStupidChar);
+```
+Also, if generics are applicable in the current scope *generics can also be passed as type arguments*.
+
 
