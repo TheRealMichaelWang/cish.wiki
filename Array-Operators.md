@@ -18,3 +18,4 @@ while(i < #array) {
 ```
 
 # Setting an Index 
+To set an array, place the arrays value followed by the index value encapsulated in brackets then a set token followed by a the value you want to set with.
