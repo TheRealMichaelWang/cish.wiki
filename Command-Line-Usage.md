@@ -6,12 +6,14 @@ There are four principle functionality flags.
 |---|---|---|---|
 |Help|```-help```|No|No|
 |Information|```-info```|No|no|
-|Compile|```-c```|Yes|Yes|
-|Run|```-r```|Yes|No|
-|Compile and Run|```-cr```|Yes|No|
-|Inspect Dump|```-d```|Yes|No
+|Compile|```-c```|Expects SuperForth Source|Expects Binary Output Destination|
+|Run|```-r```|Expects Binary|No|
+|Compile and Run|```-cr```|Expects SuperForth Source|No|
+|Inspect Dump (from superforth binary)|```-rd```|Expects Binary|No|
+|Inspect Dump (after compiling source)|```-cd```|Expects SuperForth Source|No|
 
 ## Argument/Specifier Flags
-To specify an source, use the ```-s``` flag followed by a source specifier(ie filepath).
+To specify an source, use the ```-s``` flag followed by a source specifier(ie filepath). 
 To specify an output, use the ```-o``` flag followed by an output specifier(ie filepath).
+**Note:** that a source doesn't necessarily have to be a SuperForth source or a SuperForth binary.
 **Note:** Usually the source specifier is required *before* the output specifier.
