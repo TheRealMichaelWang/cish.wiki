@@ -4,13 +4,12 @@ The CLI interface is fairly simple to use. Most functionality comprises of comma
 There are four principle functionality flags. 
 |Functionality|Flag|Expects Source|Expects Output|
 |---|---|---|---|
-|Help|```-help```|No|No|
-|Information|```-info```|No|no|
+|Information/Help|```-info```|N/A|N/A|
 |Compile|```-c```|Expects SuperForth Source|Expects Binary Output Destination|
-|Run|```-r```|Expects Binary|No|
-|Compile and Run|```-cr```|Expects SuperForth Source|No|
-|Inspect Dump (from superforth binary)|```-rd```|Expects Binary|No|
-|Inspect Dump (after compiling source)|```-cd```|Expects SuperForth Source|No|
+|Run|```-r```|Expects Binary|N/A|
+|Compile and Run|```-cr```|Expects SuperForth Source|N/A|
+|Inspect Dump (from superforth binary)|```-rd```|Expects Binary|N/A|
+|Inspect Dump (after compiling source)|```-cd```|Expects SuperForth Source|N/A|
 
 ## Argument/Specifier Flags
 To specify an source, use the ```-s``` flag followed by a source specifier(ie filepath). 
