@@ -1,5 +1,10 @@
-The CLI interface is fairly simple to use. Most functionality comprises of command line arguments. Command line arguments in supperforth are parsed from left to right. The first expected flag is a functionality flag, followed by several operand flags depending on the functionality flag, and *so forth*(you can perform more than one operation in a single command).
-
+The CLI interface is fairly simple to use. Most functionality comprises of command line arguments. Command line arguments in supperforth are parsed from left to right. The first expected flag is a functionality flag, followed by several operand flags depending on the functionality flag, and *so forth*(you can perform more than one operation in a single command):
+```
+./superforth [functionality flag] -s [source file] -o [output file]
+./superforth [functionality flag] -s [source file]
+./superforth [functionality flag]
+```
+See more on functionality flags to check whether a source or output is expected.
 ## Functionality Flags
 There are four principle functionality flags. 
 |Functionality|Flag|Expects Source|Expects Output|
