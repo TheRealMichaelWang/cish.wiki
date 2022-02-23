@@ -1,5 +1,3 @@
-Superforth type declarations are fairly simple at this point, chiefly because structures remain, as of yet, unsupported. However it eventually will be supported, and is currently in active development.
-
 # Primitive Types
 These types form the foundation of SuperForth's type system.
 | Usage | Type | Allowed Values |Size(Bytes) |
