@@ -3,7 +3,7 @@ Because SuperForth is an interpreted language, it is impossible to compile/work 
 # Writing a DLL for SuperForth
 
 ## Quick Setup
-1. If you haven't already, please download the [external interoperation SDK](https://github.com/TheRealMichaelWang/superforth/tree/main/extern). Once you have the folder on your computer, simply run make on the MakeFil in the folder. It should produce a `superforth.o` file immediately thereafter.
+1. If you haven't already, please download the [external native-interoperation SDK](https://github.com/TheRealMichaelWang/superforth/tree/main/extern). Once you have the folder on your computer, simply run make on the MakeFil in the folder. It should produce a `superforth.o` file immediately thereafter.
 
 2. Copy these two files, `superforth.h` and `superforth.o` to the folder you intend to develop the DLL in. You may freely reference `superforth.h`, but make sure that you link your program with `superforth.o` after compilation.
 
