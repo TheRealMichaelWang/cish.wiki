@@ -28,3 +28,5 @@ static int std_import(machine_t* machine, machine_reg_t* in, machine_reg_t* out)
 }
 ```
 It takes in the vm-instance, and an input and output register. All output must be written to the output register. Although there aren't any guards against writing to the input registers location, it is **highly unrecomended** to do so.
+
+Keep in mind that while each foreign function may only interact with a few parameters in a somewhat limited manner, you can also interact with static-memory/other more-complex functions to provide more powerful, feature-rich functionality. Read more about [SuperForth's Foreign Function Interface's Design Philosophy here](https://github.com/TheRealMichaelWang/superforth/wiki/Foreign-Function-Interface#the-philosophy).
