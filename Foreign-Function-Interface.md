@@ -1,4 +1,4 @@
-SuperForth's foreign function interface is more akin to a strange concoction of high-level opcode assembly. Generally speaking, there will be wrapper functions implemented via SuperForth's standard library. This documentation only applies to those who are developing foreign functions, those looking to modify SuperForth, and most likely not you.
+SuperForth's foreign function interface is more akin to a strange concoction of high-level opcode assembly. Generally speaking, there will be wrapper functions implemented via SuperForth's standard library. This documentation only applies to those who are developing foreign functions, those looking to modify SuperForth, and most likely not you, a high-level developer.
 
 # The Syntax
 SuperForth Foreign functions are composed of the ```foreign``` keyword, followed by a value representing the foreign funcion's opcode, followed by a operand value. No typechecking occurs duirng this phase, except for the foreign function opcode expression. Beware of too many automatic definitions to the degree in which type inference becomes impossible. when they are used with foreign. For example:
@@ -37,3 +37,14 @@ This table details the opcodes on a *standard*, unmodified SuperForth implementa
 | 15 | ```char``` | ```int``` | Converts a ASCII char to its int representation. |
 | 16 | None | ```int``` | Returns the UNIX time. |
 | 17 | ```array<char>``` | ```int``` | Loads a library, imports it's foreigns, and returns it's library offset |
+
+# The Philosophy
+The SuperForth Foreign Function interface designed to interop with native-C code, especially for things that cannot be done by SuperForth: for example interoperating with c to provide low-level functionality like matrix multiplication at higher speeds, or interacting with system components. Often times, the FFI serves as a bridge between an existing c-library and SuperForth
+
+As such, because the FFI is one of multiple layers (the other being the SuperForth compatible DLL, or some builtin standard functionality) in-between the metaphorical bridge, the average high-level user shouldn't be exposed to such lower-level, implementation details on a frequent basis.
+
+Because of the low level of exposure between the average user and the FFI directly, the FFI's syntax is designed to be as simple to implement, understand, and maintain as possible. Only allowing for one or zero inputs, and a potential output drastically reduces SuperForth's implementation complexity.
+
+SuperForth doesn't perform any type-checking on foreign functions chiefly because it is expected that the developer of any said library would provide a SuperForth wrapper function around any ffi-functionality. This shifts the development overhead towards the library creator, but is consistent with the SuperForth's principle of keeping it simple for high-level users. These wrappers would provide much more flexibility, potentially much more than any type-checked foreign function possibly could.
+
+The odd variable-numerical way of addressing foreign functions at an index stems from the desire to keep SuperForth's implementation relatively simple and easy to maintain. It also provides a fairly large degree of dynamism and flexibility for importing multiple libraries and interacting with native plugins.
