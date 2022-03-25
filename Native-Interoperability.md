@@ -19,7 +19,15 @@ typedef int (*foreign_func)(machine_t* machine, machine_reg_t* input, machine_re
 ```
 You can retrieve a SuperForth vm's(`machine_t`) foreign function table via the `ffi_t ffi_table` property.
 ### Making a SuperForth Garbage-Collected heap allocation
-You can interact with SuperForth by providing heap allocations that can be interpreted as structures, arrays, or potentially other allocation types. In addition these heap allocations are garbage-collected as well, so do not use them to store static memory.
+You can interact with SuperForth by providing heap allocations that can be interpreted as structures, arrays, or potentially other allocation types. In addition these heap allocations are garbage-collected as well, so do not use them to store static memory. [Read this article](https://github.com/TheRealMichaelWang/superforth/wiki/Record-Layout-and-Runtime-Implementation#record-layout) about record layouts, and how to interact with their runtime representations.
+
+The heap allocation function itself is defined like the following:
+```
+heap_alloc_t* machine_alloc(machine_t* machine, uint16_t req_size, gc_trace_mode_t trace_mode);
+```
+* `uint16_t req_size` is the length(the amount of elements/properties).
+* `gc_trace_mode_t trace_mode` represents the trace coniguration. [Read more here](https://github.com/TheRealMichaelWang/superforth/wiki/Record-Layout-and-Runtime-Implementation#runtime-implementation-with-heap-allocations) about heap allocations during runtime.
+* The return value is a memory safe, garbage collected SuperForth heap allocation.
 
 ## Some Starter Code
 ### Defining a Foreign Function
