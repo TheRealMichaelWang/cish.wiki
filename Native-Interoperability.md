@@ -7,7 +7,7 @@ Because SuperForth is an interpreted language, it is impossible to compile/work 
 
 2. Copy these two files, `superforth.h` and `superforth.o` to the folder you intend to develop the DLL in. You may freely reference `superforth.h`, but make sure that you link your program with `superforth.o` after compilation.
 
-## Some Starter Code
+## Some useful functionalities
 ### Adding a foreign function
 To add a foreign function to SuperForth's FFI, simply call the following function defined in `superforth.h`:
 ```
@@ -18,6 +18,10 @@ Where `foreign_func` is a function pointer defined like the following:
 typedef int (*foreign_func)(machine_t* machine, machine_reg_t* input, machine_reg_t* output);
 ```
 You can retrieve a SuperForth vm's(`machine_t`) foreign function table via the `ffi_t ffi_table` property.
+### Making a SuperForth Garbage-Collected heap allocation
+You can interact with SuperForth by providing heap allocations that can be interpreted as structures, arrays, or potentially other allocation types. In addition these heap allocations are garbage-collected as well, so do not use them to store static memory.
+
+## Some Starter Code
 ### Defining a Foreign Function
 Fundamentally, interoperation with C is done through foreign functions. They are function pointer types defined as:
 ```
