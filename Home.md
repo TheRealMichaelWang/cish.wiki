@@ -19,4 +19,8 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
     * [Procedure Calls](https://github.com/TheRealMichaelWang/superforth/wiki/Procedure-Calls)
 * FFI and Interoperability
   * [The Foreign Function Interface](https://github.com/TheRealMichaelWang/superforth/wiki/Foreign-Function-Interface)
+  * [Native Interoperability](https://github.com/TheRealMichaelWang/superforth/wiki/Native-Interoperability)
+* The Implementation
+  * [Record Layouts and their Runtime Implementation](https://github.com/TheRealMichaelWang/superforth/wiki/Record-Layout-and-Runtime-Implementation)
+  * [Primitives, padding, and their Implementation](https://github.com/TheRealMichaelWang/superforth/wiki/Primitives,-Padding-and-their-Implementation)
 ***
