@@ -43,6 +43,14 @@ record queue<queueElem> extends list<queueElem> {
 ```
 **Note:** You can also pass generic type parameters as type arguments because after all they are types.
 
+In addition, when generic type parameters, *for structs only*, are defined, one can also specify a type-requirement - something very much like an interface of sorts. Consider the following declaration:
+```
+record listmodif<listType extends list<any>> {
+  listType list;
+  extraProperty
+}
+```
+
 # Linking
 Note that upon any declaration of a then-undeclared identifier will declare a record type. Note that the first declaration will also specify the amount of expected generic type arguments of a record. This may cause further ```ERROR_UNEXPECTED_ARGUMENT_SIZE``` down the line when another reference to the same struct, or a record declaration uses a different amount of generic type arguments.
 
