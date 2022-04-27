@@ -17,6 +17,8 @@ Welcome to the SuperForth wiki, the only documentation repository you'll ever ne
     * [Integer and Float Operators](https://github.com/TheRealMichaelWang/superforth/wiki/Integer-and-Float-Operators)
     * [Array Indexing](https://github.com/TheRealMichaelWang/superforth/wiki/Array-Operators)
     * [Procedure Calls](https://github.com/TheRealMichaelWang/superforth/wiki/Procedure-Calls)
+* [The Standard Library](https://github.com/TheRealMichaelWang/superforth/issues/25#issuecomment-1110486596)
+  * More docs coming soon after APs.
 * FFI and Interoperability
   * [The Foreign Function Interface](https://github.com/TheRealMichaelWang/superforth/wiki/Foreign-Function-Interface)
   * [Native Interoperability](https://github.com/TheRealMichaelWang/superforth/wiki/Native-Interoperability)
