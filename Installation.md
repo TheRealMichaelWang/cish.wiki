@@ -1,5 +1,5 @@
 # Running Pre-Compiled Binaries
-1. If you're using windows, download [these binaries](https://github.com/TheRealMichaelWang/superforth/releases/tag/0.1) and run it. Note that these binaries are slower than gcc or clang compiled binaries.
+1. If you're using windows, download [these binaries](https://github.com/TheRealMichaelWang/superforth/releases/tag/1.1) and run it. Note that these binaries are slower than gcc or clang compiled binaries.
   * Alternatively, you can use your local gcc toolchain to build it. The produced binaries are much faster than the MSVC built binaries in the release folder.
 2. If your using linux, follow the compilation instructions.
 
