@@ -15,6 +15,6 @@
 3. Create a directory called ```bin``` in the same parent directory as ```src``` if you haven't done so already.
 4. Type ```make fook```. If you haven't built the program before or ```bin``` is empty it wont work - simply run ```make fook``` again. **Note: debug is a reserved keyword in make, so fook was simply the first alternative that popped into my head. 
 
-Now that you've downloaded and installed SuperForth, please refer to [the CLI Usage wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/Command-Line-Usage) for help with SuperForth's command line interface.
+Now that you've downloaded and installed cish, please refer to [the CLI Usage wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/Command-Line-Usage) for help with cish's command line interface.
 
 **Note:** There aren't any optimizations being applied in the makefile, so if you want more performance, use the ```-O3``` flag in the gcc commands.
