@@ -1,4 +1,4 @@
-SuperForth's foreign function interface is more akin to a strange concoction of high-level opcode assembly. Generally speaking, there will be wrapper functions implemented via SuperForth's standard library. This documentation only applies to those who are developing foreign functions, those looking to modify SuperForth, and most likely not you, a high-level developer.
+cish's foreign function interface is more akin to a strange concoction of high-level opcode assembly. Generally speaking, there will be wrapper functions implemented via cish's standard library. This documentation only applies to those who are developing foreign functions, those looking to modify cish, and most likely not you, a high-level developer.
 
 # The Syntax
 SuperForth Foreign functions are composed of the ```foreign``` keyword, followed by a value representing the foreign funcion's opcode, followed by a operand value. No typechecking occurs duirng this phase, except for the foreign function opcode expression. Beware of too many automatic definitions to the degree in which type inference becomes impossible. when they are used with foreign. For example:
@@ -11,12 +11,12 @@ int lib_offset = foreign[17]("./lib.so");
 foriegn[lib_offset + 9](100); $invokes behavior from lib_offset
 ```
 
-would find function number 123, which may have a different functionality depending on how you modify SuperForth, send in the operand value ```"michael"```, and write the output into ```output_var```. Errors may occur because, as mentioned before foreign functions don't perform any meaningful type checking. The function will carry out its purpose regardless of whether the input values are correct.
+would find function number 123, which may have a different functionality depending on how you modify cish, send in the operand value ```"michael"```, and write the output into ```output_var```. Errors may occur because, as mentioned before foreign functions don't perform any meaningful type checking. The function will carry out its purpose regardless of whether the input values are correct.
 
 However, if an foreign call has no input, it must have no output. Foreign call may always have inputs regardless of whether it has an output. Foreigns undergo the least amount of enforcement, so be sure to read/use foreigns correctly as described by their authors documentation.
 
 # Standard Library Foreign OpCode Table
-This table details the opcodes on a *standard*, unmodified SuperForth implementation. If you're using a modified version of SuperForth, consult it's developers before directly accessing foreign functions. Otherwise, it's best to use the wrapper functions they provide. 
+This table details the opcodes on a *standard*, unmodified cish implementation. If you're using a modified version of cish, consult it's developers before directly accessing foreign functions. Otherwise, it's best to use the wrapper functions they provide. 
 | OpCode | Expected Operand Value | Expected Output Value | Functionality |
 | --- | --- | --- | --- |
 | 0 | ```int``` | ```float``` | Converts a int to float |
