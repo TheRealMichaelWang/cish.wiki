@@ -1,6 +1,6 @@
-In SuperForth, type arguments can be used both for procedures, and records/structures. Keep in mind, however, that type arguments are only applicable for the scope in which they are defined - that also means that one cannot access a type argument defined in a scope other than the current one, including previous defined ones, or relevant scopes that encapsulate the current scope.
+In cish, type arguments can be used both for procedures, and records/structures. Keep in mind, however, that type arguments are only applicable for the scope in which they are defined - that also means that one cannot access a type argument defined in a scope other than the current one, including previous defined ones, or relevant scopes that encapsulate the current scope.
 
-As of the latest version of SuperForth, type parameters can only be used as generics - there is no associated functionality.
+As of the latest version of cish, type parameters can only be used as generics - there is no associated functionality.
 
 # Defining Type Params
 Generally speaking, generic type parameters can be defined using the following syntax:
@@ -29,7 +29,7 @@ To pass type arguments into type parameters, you'd have to pass it in using `<` 
 ```
 procwithgenerics<int, char>(myIntArray, myStupidChar);
 ```
-Also, if generics are applicable in the current scope **generics can also be passed as type arguments**. Keep in mind that SuperForth type arguments are actually non-deterministic.
+Also, if generics are applicable in the current scope **generics can also be passed as type arguments**. Keep in mind that cish type arguments are actually non-deterministic.
 
 # In Records
 Please refer to [this](https://github.com/TheRealMichaelWang/superforth/wiki/Records#using-generic-type-parameters) wiki article that details how type arguments work with records. Keep in mind, that the rules stated here all apply in the same manner.
