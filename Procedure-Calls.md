@@ -1,4 +1,4 @@
-In superforth, calling procedures is quite akin to function calls in many other programming languages. You simply place the arguments after any procedure value (from a variable, another function, array, etc...) to call.
+In cish, calling procedures is quite akin to function calls in many other programming languages. You simply place the arguments after any procedure value (from a variable, another function, array, etc...) to call.
 # Examples
 Here's a simple procedure call example:
 ```
@@ -13,7 +13,7 @@ or with arguments
 handles[i](i);
 ```
 # Recursion
-Because of SuperForth's functional nature, it is impossible to access a variable *while* it's being declared. Ultimately, this may present itself as an issue when performing recursion. Use the ```thisproc``` keyword, to refer to the *current* procedure literal that's being declared. Here are a couple of examples:
+Because of cish's functional nature, it is impossible to access a variable *while* it's being declared. Ultimately, this may present itself as an issue when performing recursion. Use the ```thisproc``` keyword, to refer to the *current* procedure literal that's being declared. Here are a couple of examples:
 ### Fibonacci
 ```
 auto fib = proc (int n) return int {
