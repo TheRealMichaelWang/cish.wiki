@@ -1,4 +1,4 @@
-**NOTE:** The content here regards the implementation details of SuperForth, and therefore may not be up to date. There is no guarantee the following content is completely accurate. 
+**NOTE:** The content here regards the implementation details of cish, and therefore may not be up to date. There is no guarantee the following content is completely accurate. 
 
 All primitives, heap-allocations, and types are represented as a `machine_reg_t` union defined as the following:
 ```
