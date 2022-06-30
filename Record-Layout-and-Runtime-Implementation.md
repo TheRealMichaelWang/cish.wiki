@@ -1,7 +1,7 @@
-**NOTE:** The content here regards the implementation details of SuperForth, and therefore may not be up to date. There is no guarantee the following content is completely accurate. 
+**NOTE:** The content here regards the implementation details of cish, and therefore may not be up to date. There is no guarantee the following content is completely accurate. 
 
 # Runtime Implementation with Heap Allocations
-SuperForth records, very much like C-style records are merely compile-time abstractions - they ultimately boil down into an abstraction over a SuperForth heap-allocation, which is defined as the following:
+cish records, very much like C-style records are merely compile-time abstractions - they ultimately boil down into an abstraction over a cish heap-allocation, which is defined as the following:
 ```
 typedef struct machine_heap_alloc {
 	machine_reg_t* registers;
