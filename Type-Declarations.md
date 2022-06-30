@@ -1,5 +1,5 @@
 # Primitive Types
-These types form the foundation of SuperForth's type system.
+These types form the foundation of cish's type system.
 | Usage | Type | Allowed Values |Size(Bytes) |
 | --- | --- | --- | --- |
 | ```bool``` | Boolean | True/False | 4 |
@@ -17,7 +17,7 @@ These types are allowed to have type arguments.
 **Note:** All supertypes have a type argument limit of 100 types. That means that procedures have can have a *maximum* of 99 arguments, and a *minimum* of 1 type argument to specify it's return type.
 
 # User-Defined/"Typedefed" types.
-These types fall under one of the following categories - some of which are super types that can handle type arguments. They can all be referenced by typing the user-defined type's relevant identifier in the place of an expected type. Note that superforth doesn't support a typedef the same way C does.
+These types fall under one of the following categories - some of which are super types that can handle type arguments. They can all be referenced by typing the user-defined type's relevant identifier in the place of an expected type. Note that cish doesn't support a typedef the same way C does.
 | Type | Is Super Type |
 | --- | --- |
 | Structs/Records | Yes |
@@ -29,10 +29,10 @@ These types have their special functionality, and don't *exactly* conform to the
 | --- | --- |
 | ```auto``` | Automatic Type |
 | ```nothing``` | Equivalent of C void |
-See the bottom of this page for more information/links regarding Superforth generics and records/structs.
+See the bottom of this page for more information/links regarding cish generics and records/structs.
 
 ## The Automatic Type
-The automatic type is only allowed in the type specification of a variable declaration or the type specification of a procedure literals return type. Any usage outside the specified use-cases should invoke a ```TYPE_NOT_ALLOWED``` error. Using the auto keyword will tell the SuperForth compiler to assume the type of the value at the *first* return statement, or the set value depending on the context of it's usage.
+The automatic type is only allowed in the type specification of a variable declaration or the type specification of a procedure literals return type. Any usage outside the specified use-cases should invoke a ```TYPE_NOT_ALLOWED``` error. Using the auto keyword will tell the cish compiler to assume the type of the value at the *first* return statement, or the set value depending on the context of it's usage.
 
 Here are a few examples that demonstrate valid use-cases of automatic typing:
 
@@ -40,7 +40,7 @@ Here are a few examples that demonstrate valid use-cases of automatic typing:
 ```
 auto i = 69;
 ```
-In the above example, using the auto keyword would tell SuperForth to assume the type of ```69``` for the variable ```i```. Ultimately ```i```'s type assumes the type of ```int```.
+In the above example, using the auto keyword would tell cish to assume the type of ```69``` for the variable ```i```. Ultimately ```i```'s type assumes the type of ```int```.
 
 2. Usage in Procedure Literals.
 ```
@@ -70,4 +70,4 @@ global array<proc<nothing, int>> handlers = [
 ```
 In the example above, all the elements of ```handlers``` are procedures that return nothing. 
 ## Type Arguments
-SuperForth Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments).
+cish Type Arguments are complicated to the degree in which a paragraph won't do it justice. Instead, refer to [the dedicated wiki page](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Arguments).
