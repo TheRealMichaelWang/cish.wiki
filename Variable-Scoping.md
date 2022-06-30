@@ -1,4 +1,4 @@
-While SuperForth tries to adhere to the principles of functional programming whenever possible, global function definitions and global variables to simulate states with multiple properties, wouldn't be possible. That being said, conflicting global and local variable names is a potential catalyst for many bugs.
+While cish tries to adhere to the principles of functional programming whenever possible, global function definitions and global variables to simulate states with multiple properties, wouldn't be possible. That being said, conflicting global and local variable names is a potential catalyst for many bugs.
 
 When the compiler sees an identifier, it tries to identify the variable in the following order:
 1. Is it a local variable?
@@ -15,4 +15,4 @@ if(condition) {
 a = b; //this is NOT OK
 int b = 40; //this is OK, and this B is seperate from the one declared in if(condition)
 ```
-**Note:** Control structures are things like while loops and if...elif..else blocks. SuperForth uses else if instead of elif. Generally speaking, in any sane language(*including* SuperForth), you cannot access variables declared outside the current scope, except for globals. 
+**Note:** Control structures are things like while loops and if...elif..else blocks. cish uses else if instead of elif. Generally speaking, in any sane language(*including* cish), you cannot access variables declared outside the current scope, except for globals. 
