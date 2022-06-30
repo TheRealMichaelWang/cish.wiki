@@ -1,4 +1,4 @@
-These four primitive types, [described in more detail here](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations#primitive-types), form the foundation of SuperForth. 
+These four primitive types, [described in more detail here](https://github.com/TheRealMichaelWang/superforth/wiki/Type-Declarations#primitive-types), form the foundation of cish. 
 
 # Integers and Floats
 Integer declarations are composed of alphanumeric strings with no decimal dots, such as:
