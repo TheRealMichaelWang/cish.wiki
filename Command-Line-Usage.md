@@ -1,8 +1,8 @@
-The CLI interface is fairly simple to use. Most functionality comprises of command line arguments. Command line arguments in supperforth are parsed from left to right. The first expected flag is a functionality flag, followed by several operand flags depending on the functionality flag, and *so forth*(you can perform more than one operation in a single command):
+The CLI interface is fairly simple to use. Most functionality comprises of command line arguments. Command line arguments in Cish are parsed from left to right. The first expected flag is a functionality flag, followed by several operand flags depending on the functionality flag. 
 ```
-./superforth [functionality flag] -s [source file] -o [output file]
-./superforth [functionality flag] -s [source file]
-./superforth [functionality flag]
+./cish [functionality flag] -s [source file] -o [output file]
+./cish [functionality flag] -s [source file]
+./cish [functionality flag]
 ```
 See more on functionality flags to check whether a source or output is expected.
 ## Functionality Flags
@@ -15,9 +15,10 @@ There are four principle functionality flags.
 |Compile and Run|```-cr```|Expects cish Source|N/A|
 |Inspect Dump (from cish binary)|```-rd```|Expects Binary|N/A|
 |Inspect Dump (after compiling source)|```-cd```|Expects cish Source|N/A|
+**Note:** Debugging is only enabled with the `-cr` functionality.
 
 ## Argument/Specifier Flags
 To specify an source, use the ```-s``` flag followed by a source specifier(ie filepath). 
 To specify an output, use the ```-o``` flag followed by an output specifier(ie filepath).
 **Note:** that a source doesn't necessarily have to be a cish source or a cish binary.
-**Note:** Usually the source specifier is required *before* the output specifier.
+**Note:** If a source is required, the source specifier and the source is required to be placed *before* the output specifier and the output file.
