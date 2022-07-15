@@ -1,3 +1,4 @@
+**NOTE:** This content is out of date. This precedes the addition of RTTI and type guards.
 **NOTE:** The content here regards the implementation details of cish, and therefore may not be up to date. There is no guarantee the following content is completely accurate. 
 
 # Runtime Implementation with Heap Allocations
