@@ -36,7 +36,7 @@ This table details the opcodes on a *standard*, unmodified cish implementation. 
 | 14 | ```int``` | ```char``` | Converts an int to it's equivalent ASCII char. |
 | 15 | ```char``` | ```int``` | Converts a ASCII char to its int representation. |
 | 16 | None | ```int``` | Returns the UNIX time. |
-| 17 | ```array<char>``` | ```int``` | Loads a library, imports it's foreigns, and returns it's library offset |
+| 19 | ```array<char>``` | ```int``` | Loads a library, imports it's foreigns, and returns it's library offset |
 
 # The Philosophy
 The cish Foreign Function interface designed to interop with native-C code, especially for things that cannot be done by cish: for example interoperating with c to provide low-level functionality like matrix multiplication at higher speeds, or interacting with system components. Often times, the FFI serves as a bridge between an existing c-library and cish
