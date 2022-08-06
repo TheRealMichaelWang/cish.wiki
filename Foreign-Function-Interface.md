@@ -17,6 +17,8 @@ However, if an foreign call has no input, it must have no output. Foreign call m
 
 # Standard Library Foreign OpCode Table
 This table details the opcodes on a *standard*, unmodified cish implementation. If you're using a modified version of cish, consult it's developers before directly accessing foreign functions. Otherwise, it's best to use the wrapper functions they provide. 
+
+## On Every Cish Platform
 | OpCode | Expected Operand Value | Expected Output Value | Functionality |
 | --- | --- | --- | --- |
 | 0 | ```int``` | ```float``` | Converts a int to float |
@@ -27,7 +29,7 @@ This table details the opcodes on a *standard*, unmodified cish implementation. 
 | 5 | ```array<char>``` | ```float``` | Converts a string to a float. |
 | 6 | ```int``` | ```array<char>``` | Converts an int to a string. |
 | 7 | ```array<char>``` | ```int``` | Converts a string to an int. |
-| 8 | ```char``` | None | Prints a character. |
+| 8 | ```char``` | None | Prints a character to stdout. |
 | 9 | None | ```char``` | Reads a character, returns ```'\0'``` if waiting for more input. |
 | 10 | None | ```int```/```float``` | Generates a random int, or float. |
 | 11 | ```float``` | ```float``` | Returns the sin of a radian angle. |
@@ -36,7 +38,29 @@ This table details the opcodes on a *standard*, unmodified cish implementation. 
 | 14 | ```int``` | ```char``` | Converts an int to it's equivalent ASCII char. |
 | 15 | ```char``` | ```int``` | Converts a ASCII char to its int representation. |
 | 16 | None | ```int``` | Returns the UNIX time. |
+| 17 | ```int``` | None | Sleeps for a given amount of milliseconds. |
+| 18 | ```int``` | ```array<any>``` | Reallocs an array - output register is also used as input. |
+
+## On the Cish Interpreter... 
+| OpCode | Expected Operand Value | Expected Output Value | Functionality |
+| --- | --- | --- | --- |
 | 19 | ```array<char>``` | ```int``` | Loads a library, imports it's foreigns, and returns it's library offset |
+| 20 | ```int``` | ```array<int>``` | Initializes an array full of zero-values. Works for `char`, `int`, and `bool`. |
+
+## On the Cish Compiler (with `-robomode` or `-vex`)...
+| OpCode | Expected Operand Value | Expected Output Value | Functionality |
+| --- | --- | --- | --- |
+| 19 | None | ```int``` | Returns the competition mode |
+| 20 | ```array<char>``` | None | Logs a message to the robot and stdout. |
+| 21 | ```int``` | None | Selects a Vex Port. |
+| 22 | ```int``` | None | Gets a motor encoding at a port. |
+| 23 | ```int```* | None | Configures a motors gearset. |
+| 24 | ```int```* | None | Configures motor encoding units for motor. |
+| 25 | ```bool```* | None | Configures motor in reverse mode or not. |
+| 26 | ```int``` | None | Gets the RPM of a motor. |
+| 27 | ```int``` | None | Sets a motors encoding position to zero. |
+
+The asterisk means a motor port must be selected prior to calling the said foreign function, via foreign function `21`, in addition to the requested operand.
 
 # The Philosophy
 The cish Foreign Function interface designed to interop with native-C code, especially for things that cannot be done by cish: for example interoperating with c to provide low-level functionality like matrix multiplication at higher speeds, or interacting with system components. Often times, the FFI serves as a bridge between an existing c-library and cish
