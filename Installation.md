@@ -7,7 +7,7 @@
 1. [Download the source](https://github.com/TheRealMichaelWang/superforth/archive/refs/heads/main.zip)
 2. Unzip the zip file.
 3. Create a directory called ```bin``` in the same parent directory as ```src```.
-4. Run the makefile. It won't work the first time - please run it again. Every successive compilation should be succesful.
+4. Run make. It won't work the first time - please run it again. Every successive compilation should be succesful.
 
 # Debugging
 1. [Download the source](https://github.com/TheRealMichaelWang/superforth/archive/refs/heads/main.zip) if you haven't done so already.
