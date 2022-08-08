@@ -5,7 +5,7 @@ global readonly auto myProc = proc (int a, int b) return int {
 }
 ```
 However there are other ways to declare a procedure that are often times less verbose:
-- ###For regular, named functions
+- ### For regular, named functions
 ```
 proc helloThere() {
   println("Hello There, General Kenobi!");
@@ -23,7 +23,7 @@ readonly auto helloThere = proc() return nothing {
   println("Hello There, General Kenobi!");
 }
 ```
-- ###For "lambdas"
+- ### For "lambdas"
 ```
 proc myLambda(int a, int b) => a + b;
 ```
