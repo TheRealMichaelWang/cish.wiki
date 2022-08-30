@@ -3,7 +3,7 @@ While cish tries to adhere to the principles of functional programming whenever 
 When the compiler sees an identifier, it tries to identify the variable in the following order:
 1. Is it a local variable?
 2. Is it a global variable?
-If none of the following steps above succede, an ```ERROR_VARIABLE_UNDEF``` is invoked.
+If none of the following steps above succeed, an ```ERROR_VARIABLE_UNDEF``` is invoked.
 
 **Note:** that all this applies within the current scope (the current procedure declaration). However it should be noted, that unlike many dynamic languages, you *cannot* access variables declared in a control structure (if, else, elif) from the outside. However it should be noted that control structures can access variables declared *before* that control structure. For example:
 ```
